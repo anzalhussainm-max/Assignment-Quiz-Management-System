@@ -108,11 +108,7 @@ python app.py
 
 ---
 
-## 📸 Screenshots
 
-> Add screenshots of the Dashboard, Student Management, Assignment, Quiz, Submission, and Performance pages here.
-
----
 
 ## 👨‍💻 Author
 
